@@ -1,6 +1,6 @@
 # Soccer Player Rating Analysis | Regression in Python
 
-How closely can recorded player skills reproduce an overall FIFA rating? I built and evaluated a regression workflow on 18,207 player records. On the same held-out players, ridge regression cut average error from **5.35 to 1.80 rating points** compared with predicting the training-set average.
+I built a Python regression workflow to estimate published FIFA ratings from recorded player attributes. I evaluated the model on 18,207 player records using a shared holdout for both models. **Ridge regression reduced mean absolute error from 5.35 to 1.80 rating points** compared with predicting the training-set average.
 
 [Verification script](analysis/verify.py) · [Source data](football.csv) · [Original report](football.docx)
 
